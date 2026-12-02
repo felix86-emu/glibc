@@ -38,6 +38,7 @@ jobs:
         run: |
           mkdir -p build
           cd build
+          echo "user-defined-trusted-dirs = /lib/riscv64-linux-gnu /usr/lib/riscv64-linux-gnu /lib /usr/lib" > configparms
           ../configure \
             --host=riscv64-linux-gnu \
             --build=x86_64-linux-gnu \
